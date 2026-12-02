@@ -1,73 +1,68 @@
-<h1 align="center">Edu Calvo</h1>
+<a href="https://educalvolopez.com">
+  <img src="assets/banner.webp" alt="Edu Calvo, AI Design Engineer in Madrid, next to two handheld consoles showing SmoothUI and UI Craft" width="100%" />
+</a>
 
-<p align="center">
-  <strong>Web Designer & Frontend Developer from Madrid</strong><br/>
-  I design and build interfaces that feel smooth, look clean, and simply work.
-</p>
+I'm Edu, an AI design engineer in Madrid. I design interfaces and build them myself: microinteractions, design systems and tools for working with coding agents. Designing and coding for the web since 2015.
 
-<p align="center">
-  <a href="https://educalvolopez.com">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://x.com/educalvolpz">X/Twitter</a> &nbsp;·&nbsp;
-  <a href="https://dribbble.com/educlopez93">Dribbble</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/educlopez/">LinkedIn</a>
-</p>
+[Portfolio](https://educalvolopez.com) · [X](https://x.com/educalvolpz) · [LinkedIn](https://www.linkedin.com/in/educlopez/) · [Dribbble](https://dribbble.com/educalvolpz) · [Blog](https://educalvolopez.com/en/blog)
 
----
+<!-- stats:start -->
+**2,332** stars across my repos · **190** followers · **8,345** visits to [educalvolopez.com](https://educalvolopez.com)
+<!-- stats:end -->
 
-### About
+### Latest
 
-I'm Eduardo — I've been designing and coding for the web since 2015. My work sits at the intersection of design and engineering: component libraries, animated interfaces, AI-powered tools, and the occasional side project just for fun.
+**[The Christmas Trail](https://advent.educalvolopez.com/)**, an advent calendar for design engineers. A 3D pop-up book where a courier squirrel delivers 24 letters, one a day until 24 December, each with an interface detail you try live. Launched 1 December 2026.
 
-I care about the details — easing curves, spacing, typography, the things that make software *feel* right.
+### What I build
 
----
+<!-- projects:start -->
+| Project | What it is | Stars | Last push |
+| --- | --- | ---: | --- |
+| [**SmoothUI**](https://smoothui.dev) | Animated React components with Tailwind and Motion, installable through the shadcn registry | 1,081 | yesterday |
+| [**UI Craft**](https://ui-craft.smoothui.dev) | A design engineering system for AI coding agents, installed as an agent skill | 496 | yesterday |
+| [**The Gridcn**](https://thegridcn.com) | A Tron: Ares inspired theme system for shadcn/ui | 403 | today |
+| [**Design Bites**](https://sparkbites.dev) | Curated DESIGN.md files that decode inspiring websites for AI agents | 98 | yesterday |
+| [**Codevator**](https://codevator.dev) | Background music while Claude Code works, silence when it needs you | 65 | today |
+| [**Diorama**](https://dioramas.dev) | Agent skills that build animated isometric illustrations as self-contained HTML | 63 | today |
+| [**Glim**](https://github.com/educlopez/glim) | A Mac app to run AI agents on a content repo, with reviewed publishing | 0 | yesterday |
+| [**Mallard**](https://mallard.educalvolopez.com) | Skills, commands and subagents for PrestaShop development, synced with one CLI | 5 | yesterday |
+| [**Wingtics**](https://wingtics.com) | Analytics connectors and dashboard widgets for Plausible, GA4, Vercel, Umami and PostHog | 5 | today |
+| [**Polaris**](https://polaris.educalvolopez.com) | A portfolio template built with Astro | 24 | 16 days ago |
+<!-- projects:end -->
 
-### Featured Projects
+### Recent releases
 
-| Project | Description | |
-|---------|-------------|---|
-| [**smoothui.dev**](https://smoothui.dev) | Animated UI component library for React, Tailwind & Motion | ![Stars](https://img.shields.io/github/stars/educlopez/smoothui?style=flat&color=yellow) |
-| [**thegridcn-ui**](https://github.com/educlopez/thegridcn-ui) | Tron-inspired theme system for shadcn/ui — 50+ components, 6 themes | ![Stars](https://img.shields.io/github/stars/educlopez/thegridcn-ui?style=flat&color=yellow) |
-| [**codevator.dev**](https://codevator.dev) | Background music for AI coding agents — plays while they work, stops when they need you | ![Stars](https://img.shields.io/github/stars/educlopez/codevator?style=flat&color=yellow) |
-| [**sparkbites.dev**](https://sparkbites.dev) | Curated directory of web design inspiration with color palettes, typography & stats | |
-| [**Polaris**](https://github.com/educlopez/Polaris) | Clean portfolio template built with Astro for designers & developers | ![Stars](https://img.shields.io/github/stars/educlopez/Polaris?style=flat&color=yellow) |
-| [**ui-craft**](https://ui-craft.smoothui.dev) | Design engineering skill that teaches AI agents to build interfaces with real taste | ![Stars](https://img.shields.io/github/stars/educlopez/ui-craft?style=flat&color=yellow) |
-| [**roast.educalvolopez.com**](https://roast.educalvolopez.com) | Submit your website, get a free redesign | |
+<!-- releases:start -->
+- **smoothui** [v4.4.1](https://github.com/educlopez/smoothui/releases/tag/v4.4.1), yesterday
+- **mallard** [v0.42.0](https://github.com/educlopez/mallard/releases/tag/v0.42.0), 6 days ago
+- **ui-craft** [v1.0.21](https://github.com/educlopez/ui-craft/releases/tag/v1.0.21), 26 days ago
+- **diorama** [v1.4.0](https://github.com/educlopez/diorama/releases/tag/v1.4.0), 29 days ago
+- **mcp-intervals** [v1.6.0](https://github.com/educlopez/mcp-intervals/releases/tag/v1.6.0), 2 months ago
+<!-- releases:end -->
 
----
+### Recent writing
 
-### Stack
+<!-- writing:start -->
+- [Your Agent No Longer Loads Every Tool: Tool Search Comes to Gemini](https://educalvolopez.com/en/blog/herramientas-del-agente-bajo-demanda)
+- [Magnific for the Scene; a Demo to Explain the Product](https://educalvolopez.com/en/blog/magnific-ia-escenas-demo-ui-producto)
+- [Why I Built a Mac App for Working with Agents on My Content](https://educalvolopez.com/en/blog/glim-app-mac-agentes-contenido)
+- [Product Promos with HTML, CSS and AI Agents: Trying HyperFrames](https://educalvolopez.com/en/blog/videos-promocionales-html-css-ia-hyperframes)
+<!-- writing:end -->
 
-![Next.js](https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=fff&style=flat)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=000&style=flat)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=flat)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000&style=flat)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=fff&style=flat)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?logo=astro&logoColor=fff&style=flat)
-![Three.js](https://img.shields.io/badge/Three.js-000?logo=threedotjs&logoColor=fff&style=flat)
-![Motion](https://img.shields.io/badge/Motion-000?logo=framer&logoColor=fff&style=flat)
-![GSAP](https://img.shields.io/badge/GSAP-88CE02?logo=greensock&logoColor=000&style=flat)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=fff&style=flat)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=fff&style=flat)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=fff&style=flat)
-![Framer](https://img.shields.io/badge/Framer-05F?logo=framer&logoColor=fff&style=flat)
-![Vercel](https://img.shields.io/badge/Vercel-000?logo=vercel&logoColor=fff&style=flat)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=flat)
-![pnpm](https://img.shields.io/badge/pnpm-F69220?logo=pnpm&logoColor=fff&style=flat)
-![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?logo=turborepo&logoColor=fff&style=flat)
+### A year of commits
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/educlopez/educlopez/output/snake-dark.svg" />
+  <img alt="A snake eating my contribution graph, in the pink and orange of my brand" src="https://raw.githubusercontent.com/educlopez/educlopez/output/snake-light.svg" />
+</picture>
 
-### GitHub Stats
+### Tools
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=educlopez&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&text_color=888&icon_color=888&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=educlopez&layout=compact&hide_title=true&hide_border=true&bg_color=00000000&text_color=888&langs_count=6" height="160" />
-</p>
+React, Next.js, TypeScript, Tailwind CSS, Motion, Three.js and Figma, with Claude Code, Codex and Cursor doing a good share of the typing.
 
----
+### Contact
 
-<p align="center">
-  <a href="mailto:educlopez93@gmail.com">educlopez93@gmail.com</a> &nbsp;·&nbsp;
-  <a href="https://educalvolopez.com">educalvolopez.com</a>
-</p>
+Open to freelance projects. Write to [educlopez93@gmail.com](mailto:educlopez93@gmail.com) or find me on [X](https://x.com/educalvolpz).
+
+<sub><!-- updated:start -->Updated 2 Dec 2026 by a GitHub Action.<!-- updated:end --></sub>
