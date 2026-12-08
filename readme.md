@@ -7,7 +7,7 @@ I'm Edu, an AI design engineer in Madrid. I design interfaces and build them mys
 [Portfolio](https://educalvolopez.com) · [X](https://x.com/educalvolpz) · [LinkedIn](https://www.linkedin.com/in/educlopez/) · [Dribbble](https://dribbble.com/educalvolpz) · [Blog](https://educalvolopez.com/en/blog)
 
 <!-- stats:start -->
-**2,357** stars across my repos · **192** followers · **8,665** visits to [educalvolopez.com](https://educalvolopez.com)
+**2,364** stars across my repos · **193** followers · **8,705** visits to [educalvolopez.com](https://educalvolopez.com)
 <!-- stats:end -->
 
 ### Latest
@@ -19,35 +19,35 @@ I'm Edu, an AI design engineer in Madrid. I design interfaces and build them mys
 <!-- projects:start -->
 | Project | What it is | Stars | Last push |
 | --- | --- | ---: | --- |
-| [**SmoothUI**](https://smoothui.dev) | Animated React components with Tailwind and Motion, installable through the shadcn registry | 1,088 | today |
-| [**UI Craft**](https://ui-craft.smoothui.dev) | A design engineering system for AI coding agents, installed as an agent skill | 505 | yesterday |
-| [**The Gridcn**](https://thegridcn.com) | A Tron: Ares inspired theme system for shadcn/ui | 403 | today |
-| [**Design Bites**](https://sparkbites.dev) | Curated DESIGN.md files that decode inspiring websites for AI agents | 98 | 6 days ago |
-| [**Codevator**](https://codevator.dev) | Background music while Claude Code works, silence when it needs you | 65 | 5 days ago |
-| [**Diorama**](https://dioramas.dev) | Agent skills that build animated isometric illustrations as self-contained HTML | 69 | 3 days ago |
-| [**Glim**](https://github.com/educlopez/glim) | A Mac app to run AI agents on a content repo, with reviewed publishing | 0 | 4 days ago |
-| [**Mallard**](https://mallard.educalvolopez.com) | Skills, commands and subagents for PrestaShop development, synced with one CLI | 5 | today |
-| [**Wingtics**](https://wingtics.com) | Analytics connectors and dashboard widgets for Plausible, GA4, Vercel, Umami and PostHog | 6 | 5 days ago |
-| [**Polaris**](https://polaris.educalvolopez.com) | A portfolio template built with Astro | 25 | 21 days ago |
+| [**SmoothUI**](https://smoothui.dev) | Animated React components with Tailwind and Motion, installable through the shadcn registry | 1,090 | today |
+| [**UI Craft**](https://ui-craft.smoothui.dev) | A design engineering system for AI coding agents, installed as an agent skill | 506 | 2 days ago |
+| [**The Gridcn**](https://thegridcn.com) | A Tron: Ares inspired theme system for shadcn/ui | 404 | today |
+| [**Design Bites**](https://sparkbites.dev) | Curated DESIGN.md files that decode inspiring websites for AI agents | 99 | 7 days ago |
+| [**Codevator**](https://codevator.dev) | Background music while Claude Code works, silence when it needs you | 65 | 6 days ago |
+| [**Diorama**](https://dioramas.dev) | Agent skills that build animated isometric illustrations as self-contained HTML | 70 | 4 days ago |
+| [**Glim**](https://github.com/educlopez/glim) | A Mac app to run AI agents on a content repo, with reviewed publishing | 0 | 5 days ago |
+| [**Mallard**](https://mallard.educalvolopez.com) | Skills, commands and subagents for PrestaShop development, synced with one CLI | 5 | yesterday |
+| [**Wingtics**](https://wingtics.com) | Analytics connectors and dashboard widgets for Plausible, GA4, Vercel, Umami and PostHog | 6 | 6 days ago |
+| [**Polaris**](https://polaris.educalvolopez.com) | A portfolio template built with Astro | 25 | 22 days ago |
 <!-- projects:end -->
 
 ### Recent releases
 
 <!-- releases:start -->
-- **smoothui** [v4.5.0](https://github.com/educlopez/smoothui/releases/tag/v4.5.0), yesterday
-- **mallard** [v0.42.0](https://github.com/educlopez/mallard/releases/tag/v0.42.0), 11 days ago
+- **sundial** [v1.0.0](https://github.com/educlopez/sundial/releases/tag/v1.0.0), today
+- **smoothui** [v4.5.0](https://github.com/educlopez/smoothui/releases/tag/v4.5.0), 2 days ago
+- **mallard** [v0.42.0](https://github.com/educlopez/mallard/releases/tag/v0.42.0), 12 days ago
 - **ui-craft** [v1.0.21](https://github.com/educlopez/ui-craft/releases/tag/v1.0.21), a month ago
 - **diorama** [v1.4.0](https://github.com/educlopez/diorama/releases/tag/v1.4.0), a month ago
-- **mcp-intervals** [v1.6.0](https://github.com/educlopez/mcp-intervals/releases/tag/v1.6.0), 2 months ago
 <!-- releases:end -->
 
 ### Recent writing
 
 <!-- writing:start -->
+- [Show It Before You Charge for It: Personalization on the Product Page](https://educalvolopez.com/en/blog/personalizacion-ficha-producto)
 - [Studio Photos for Your Store From a Phone Photo](https://educalvolopez.com/en/blog/fotos-producto-ia-tienda-online)
 - [How I Built a Mesh Gradient Generator with WebGL and OKLab](https://educalvolopez.com/en/blog/degradado-de-malla-oklab-webgl)
 - [AI in an Online Store, Beyond the Chatbot in the Corner](https://educalvolopez.com/en/blog/ia-ecommerce-mas-alla-del-chatbot)
-- [Online Store Microinteractions: from the Buy Button to the Filters](https://educalvolopez.com/en/blog/microinteracciones-tienda-online-ux-ui)
 <!-- writing:end -->
 
 ### A year of commits
@@ -65,4 +65,4 @@ React, Next.js, TypeScript, Tailwind CSS, Motion, Three.js and Figma, with Claud
 
 Open to freelance projects. Write to [educlopez93@gmail.com](mailto:educlopez93@gmail.com) or find me on [X](https://x.com/educalvolpz).
 
-<sub><!-- updated:start -->Updated 7 Dec 2026 by a GitHub Action.<!-- updated:end --></sub>
+<sub><!-- updated:start -->Updated 8 Dec 2026 by a GitHub Action.<!-- updated:end --></sub>
