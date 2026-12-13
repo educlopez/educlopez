@@ -7,7 +7,7 @@ I'm Edu, an AI design engineer in Madrid. I design interfaces and build them mys
 [Portfolio](https://educalvolopez.com) · [X](https://x.com/educalvolpz) · [LinkedIn](https://www.linkedin.com/in/educlopez/) · [Dribbble](https://dribbble.com/educalvolpz) · [Blog](https://educalvolopez.com/en/blog)
 
 <!-- stats:start -->
-**2,388** stars across my repos · **194** followers · **8,925** visits to [educalvolopez.com](https://educalvolopez.com)
+**2,391** stars across my repos · **193** followers · **9,005** visits to [educalvolopez.com](https://educalvolopez.com)
 <!-- stats:end -->
 
 ### Latest
@@ -20,25 +20,25 @@ I'm Edu, an AI design engineer in Madrid. I design interfaces and build them mys
 | Project | What it is | Stars | Last push |
 | --- | --- | ---: | --- |
 | [**SmoothUI**](https://smoothui.dev) | Animated React components with Tailwind and Motion, installable through the shadcn registry | 1,097 | today |
-| [**UI Craft**](https://ui-craft.smoothui.dev) | A design engineering system for AI coding agents, installed as an agent skill | 518 | yesterday |
-| [**The Gridcn**](https://thegridcn.com) | A Tron: Ares inspired theme system for shadcn/ui | 405 | today |
-| [**Design Bites**](https://sparkbites.dev) | Curated DESIGN.md files that decode inspiring websites for AI agents | 99 | 12 days ago |
-| [**Codevator**](https://codevator.dev) | Background music while Claude Code works, silence when it needs you | 65 | today |
-| [**Diorama**](https://dioramas.dev) | Agent skills that build animated isometric illustrations as self-contained HTML | 71 | today |
-| [**Glim**](https://github.com/educlopez/glim) | A Mac app to run AI agents on a content repo, with reviewed publishing | 0 | 2 days ago |
-| [**Mallard**](https://mallard.educalvolopez.com) | Skills, commands and subagents for PrestaShop development, synced with one CLI | 5 | 5 days ago |
-| [**Wingtics**](https://wingtics.com) | Analytics connectors and dashboard widgets for Plausible, GA4, Vercel, Umami and PostHog | 7 | today |
-| [**Polaris**](https://polaris.educalvolopez.com) | A portfolio template built with Astro | 25 | 26 days ago |
+| [**UI Craft**](https://ui-craft.smoothui.dev) | A design engineering system for AI coding agents, installed as an agent skill | 519 | today |
+| [**The Gridcn**](https://thegridcn.com) | A Tron: Ares inspired theme system for shadcn/ui | 406 | yesterday |
+| [**Design Bites**](https://sparkbites.dev) | Curated DESIGN.md files that decode inspiring websites for AI agents | 99 | 13 days ago |
+| [**Codevator**](https://codevator.dev) | Background music while Claude Code works, silence when it needs you | 65 | yesterday |
+| [**Diorama**](https://dioramas.dev) | Agent skills that build animated isometric illustrations as self-contained HTML | 72 | yesterday |
+| [**Glim**](https://github.com/educlopez/glim) | A Mac app to run AI agents on a content repo, with reviewed publishing | 0 | 3 days ago |
+| [**Mallard**](https://mallard.educalvolopez.com) | Skills, commands and subagents for PrestaShop development, synced with one CLI | 5 | 6 days ago |
+| [**Wingtics**](https://wingtics.com) | Analytics connectors and dashboard widgets for Plausible, GA4, Vercel, Umami and PostHog | 7 | yesterday |
+| [**Polaris**](https://polaris.educalvolopez.com) | A portfolio template built with Astro | 25 | 27 days ago |
 <!-- projects:end -->
 
 ### Recent releases
 
 <!-- releases:start -->
-- **telltale** [v1.6.0](https://github.com/educlopez/telltale/releases/tag/v1.6.0), 2 days ago
-- **smoothui** [v4.5.0](https://github.com/educlopez/smoothui/releases/tag/v4.5.0), 6 days ago
-- **mallard** [v0.42.0](https://github.com/educlopez/mallard/releases/tag/v0.42.0), 16 days ago
+- **orbis-releases** [v0.2.0](https://github.com/educlopez/orbis-releases/releases/tag/v0.2.0), today
+- **telltale** [v1.6.0](https://github.com/educlopez/telltale/releases/tag/v1.6.0), 3 days ago
+- **smoothui** [v4.5.0](https://github.com/educlopez/smoothui/releases/tag/v4.5.0), 7 days ago
+- **mallard** [v0.42.0](https://github.com/educlopez/mallard/releases/tag/v0.42.0), 17 days ago
 - **ui-craft** [v1.0.21](https://github.com/educlopez/ui-craft/releases/tag/v1.0.21), a month ago
-- **diorama** [v1.4.0](https://github.com/educlopez/diorama/releases/tag/v1.4.0), a month ago
 <!-- releases:end -->
 
 ### Recent writing
@@ -65,4 +65,4 @@ React, Next.js, TypeScript, Tailwind CSS, Motion, Three.js and Figma, with Claud
 
 Open to freelance projects. Write to [educlopez93@gmail.com](mailto:educlopez93@gmail.com) or find me on [X](https://x.com/educalvolpz).
 
-<sub><!-- updated:start -->Updated 12 Dec 2026 by a GitHub Action.<!-- updated:end --></sub>
+<sub><!-- updated:start -->Updated 13 Dec 2026 by a GitHub Action.<!-- updated:end --></sub>
