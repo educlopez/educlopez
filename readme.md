@@ -7,7 +7,7 @@ I'm Edu, an AI design engineer in Madrid. I design interfaces and build them mys
 [Portfolio](https://educalvolopez.com) · [X](https://x.com/educalvolpz) · [LinkedIn](https://www.linkedin.com/in/educlopez/) · [Dribbble](https://dribbble.com/educalvolpz) · [Blog](https://educalvolopez.com/en/blog)
 
 <!-- stats:start -->
-**2,419** stars across my repos · **193** followers · **9,145** visits to [educalvolopez.com](https://educalvolopez.com)
+**2,427** stars across my repos · **194** followers · **9,185** visits to [educalvolopez.com](https://educalvolopez.com)
 <!-- stats:end -->
 
 ### Latest
@@ -19,25 +19,25 @@ I'm Edu, an AI design engineer in Madrid. I design interfaces and build them mys
 <!-- projects:start -->
 | Project | What it is | Stars | Last push |
 | --- | --- | ---: | --- |
-| [**SmoothUI**](https://smoothui.dev) | Animated React components with Tailwind and Motion, installable through the shadcn registry | 1,119 | today |
-| [**UI Craft**](https://ui-craft.smoothui.dev) | A design engineering system for AI coding agents, installed as an agent skill | 524 | 2 days ago |
+| [**SmoothUI**](https://smoothui.dev) | Animated React components with Tailwind and Motion, installable through the shadcn registry | 1,126 | today |
+| [**UI Craft**](https://ui-craft.smoothui.dev) | A design engineering system for AI coding agents, installed as an agent skill | 525 | 2 days ago |
 | [**The Gridcn**](https://thegridcn.com) | A Tron: Ares inspired theme system for shadcn/ui | 406 | 4 days ago |
 | [**Design Bites**](https://sparkbites.dev) | Curated DESIGN.md files that decode inspiring websites for AI agents | 99 | 15 days ago |
 | [**Codevator**](https://codevator.dev) | Background music while Claude Code works, silence when it needs you | 65 | 4 days ago |
 | [**Diorama**](https://dioramas.dev) | Agent skills that build animated isometric illustrations as self-contained HTML | 73 | 4 days ago |
-| [**Glim**](https://github.com/educlopez/glim) | A Mac app to run AI agents on a content repo, with reviewed publishing | 0 | 5 days ago |
-| [**Mallard**](https://mallard.educalvolopez.com) | Skills, commands and subagents for PrestaShop development, synced with one CLI | 5 | 8 days ago |
-| [**Wingtics**](https://wingtics.com) | Analytics connectors and dashboard widgets for Plausible, GA4, Vercel, Umami and PostHog | 7 | yesterday |
-| [**Polaris**](https://polaris.educalvolopez.com) | A portfolio template built with Astro | 25 | 29 days ago |
+| [**Glim**](https://github.com/educlopez/glim) | A Mac app to run AI agents on a content repo, with reviewed publishing | 0 | 6 days ago |
+| [**Mallard**](https://mallard.educalvolopez.com) | Skills, commands and subagents for PrestaShop development, synced with one CLI | 5 | 9 days ago |
+| [**Wingtics**](https://wingtics.com) | Analytics connectors and dashboard widgets for Plausible, GA4, Vercel, Umami and PostHog | 7 | 2 days ago |
+| [**Polaris**](https://polaris.educalvolopez.com) | A portfolio template built with Astro | 25 | a month ago |
 <!-- projects:end -->
 
 ### Recent releases
 
 <!-- releases:start -->
-- **smoothui** [cli-v1.3.0](https://github.com/educlopez/smoothui/releases/tag/cli-v1.3.0), yesterday
-- **orbis-releases** [v0.2.0](https://github.com/educlopez/orbis-releases/releases/tag/v0.2.0), 2 days ago
-- **telltale** [v1.6.0](https://github.com/educlopez/telltale/releases/tag/v1.6.0), 5 days ago
-- **mallard** [v0.42.0](https://github.com/educlopez/mallard/releases/tag/v0.42.0), 19 days ago
+- **orbis-releases** [v0.2.1](https://github.com/educlopez/orbis-releases/releases/tag/v0.2.1), today
+- **smoothui** [cli-v1.3.0](https://github.com/educlopez/smoothui/releases/tag/cli-v1.3.0), 2 days ago
+- **telltale** [v1.6.0](https://github.com/educlopez/telltale/releases/tag/v1.6.0), 6 days ago
+- **mallard** [v0.42.0](https://github.com/educlopez/mallard/releases/tag/v0.42.0), 20 days ago
 - **ui-craft** [v1.0.21](https://github.com/educlopez/ui-craft/releases/tag/v1.0.21), a month ago
 <!-- releases:end -->
 
